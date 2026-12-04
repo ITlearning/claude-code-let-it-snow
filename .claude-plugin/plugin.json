@@ -1,0 +1,11 @@
+{
+  "name": "let-it-snow",
+  "version": "0.1.0",
+  "description": "A snowy Christmas look for Claude Code: a snowfall scene, holiday colors and soft bells in the desktop app, and falling snow in the terminal.",
+  "author": { "name": "ITlearning", "url": "https://github.com/ITlearning" },
+  "homepage": "https://github.com/ITlearning/claude-code-let-it-snow",
+  "repository": "https://github.com/ITlearning/claude-code-let-it-snow",
+  "license": "MIT",
+  "keywords": ["theme", "snow", "christmas", "winter"],
+  "types": "./types/index.d.ts"
+}
