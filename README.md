@@ -50,11 +50,17 @@ To switch to the fullscreen layout, run `/tui fullscreen` (`/tui default` switch
 
 ## Desktop app
 
-The backdrop scene, in dark and light mode:
+In the Claude app's Code tab, a snowy night falls behind the conversation, with Christmas lights, pine trees and a holly-red edge on your messages:
+
+![Claude Code in the desktop app with the snowy night backdrop](docs/desktop-dark.gif)
+
+Light mode turns it into a winter day:
+
+![Claude Code in the desktop app with the winter day backdrop](docs/desktop-light.gif)
 
 | Dark | Light |
 | --- | --- |
-| ![Snowy night backdrop](docs/desktop-backdrop-dark.png) | ![Winter day backdrop](docs/desktop-backdrop-light.png) |
+| ![Snowy night, dark mode](docs/desktop-dark.png) | ![Winter day, light mode](docs/desktop-light.png) |
 
 The sound plays once you press the speaker button in the session's title bar: soft wind, an occasional distant bell, and small chimes when you send a message or Claude finishes a turn.
 
